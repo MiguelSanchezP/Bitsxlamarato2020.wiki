@@ -23,9 +23,13 @@ The user can establish whether he wants a plot or just the calculations. Moreove
 
 This file returns an array in where all the 'weighted' symptoms are listed, and also the side they tend to.
 * ### generate_possible_combinations (conditions)
-This function is called immediately after the `compare` one so that the 'weighted' values are passed as the only parameter. It works by generating all the possible combinations among the 'weighted' symptoms that tend to the same side. This is later passed as the values
+This function is called immediately after the `compare` one so that the 'weighted' values are passed as the only parameter. It works by generating all the possible combinations among the 'weighted' symptoms that tend to the same side. These combinations are later returned.
 * ### check_for_multiple_symptoms (patients_positive, patients_negative, symptoms_raw, plot, gender)
+This function is very similar to `check_for_symptoms`, even though in this case it is required that the patient experiments all the conditions specified simultaneously. The percentage of patients that present them is returned, and is the data used to finally calculate the probability of being diagnosed with SARS-CoV-2.
+
+While the function is being executed, pie charts are generated in pairs in order to compare between the positive and the negative patients. 
 * ### Probability calculation
-* ### Patient classification
-* ### Exportation to .txt
+The probability of having the virus is calculated through iteration among all the genders and all the combinations, and after some straightforward calculations, a value can be obtained being it the probability. These are later written into a .txt
+* ### Patient & symptoms classification
+In order to classify the patients and the symptoms, a large variable and a set of `if` methods check among the `.csv` dataset to retrieve the fields that may be of interest for the study.
 
