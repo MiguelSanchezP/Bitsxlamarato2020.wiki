@@ -13,6 +13,9 @@ In order to execute this file on a Linux machine command-line, the following com
 Eventually this file exports a `.txt` file under the directory `Output` in which the calculated probabilities are printed. For a greater detail on the probabilities, take a glance at the following section.
 ## Algorithms & Functions
 * ### check_for_symptoms(patients, symptoms, plot, sex, status)
+This function aims to look the amount of patients that present a symptom. It makes use of five different variables, being `patients` for an array containing the `.csv` lines of every patient to consider, `symptoms` stands for the list of symptoms separated through a comma, `plot` is a boolean which says whether to make a plot with the data or not, `sex` a boolean that tells the function to consider the patients based on their gender or not and `status` a variable to indicate a differential trait of the group of patients considering.
+
+When this function is called, the values for every symptom would be returned shaped in a two-dimensional array, alongside with a representative pie chart.
 * ### compare (ppd, npd, plot, min_difference, sex)
 * ### check_for_multiple_symptoms (patients_positive, patients_negative, symptoms_raw, plot, gender)
 * ### generate_possible_combinations (conditions)
