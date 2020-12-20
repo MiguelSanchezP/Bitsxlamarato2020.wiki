@@ -12,3 +12,11 @@ In order to execute this file on a Linux machine command-line, the following com
 ## Output
 Eventually this file exports a `.txt` file under the directory `Output` in which the calculated probabilities are printed. For a greater detail on the probabilities, take a glance at the following section.
 ## Algorithms & Functions
+* ### check_for_symptoms(patients, symptoms, plot, sex, status)
+* ### compare (ppd, npd, plot, min_difference, sex)
+* ### check_for_multiple_symptoms (patients_positive, patients_negative, symptoms_raw, plot, gender)
+* ### generate_possible_combinations (conditions)
+* ### Probability calculation
+* ### Patient classification
+* ### Exportation to .txt
+
