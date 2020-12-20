@@ -5,6 +5,7 @@ The aim of this project is to find whether a symptom or a set of symptoms among 
 This project relies strongly on plotting and analysing data, and thus some external libraries had to be imported:
 * matplotlib
 * numpy
+
 If these are not installed on the system, do NOT expect the program to work
 ## Structure
  
